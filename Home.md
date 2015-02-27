@@ -10,4 +10,4 @@
 
    * [Projektiplaan] (https://github.com/dummyanni/Timeraft/wiki/Projektiplaan)
    
-   * [Testkeskkond](https://timeraft.cloudapp.net)
+   * [Testkeskkond](timeraft.cloudapp.net)
