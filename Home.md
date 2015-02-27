@@ -8,6 +8,6 @@
 
 2. Teine etapp
 
-   * [Projektiplaan] (https://github.com/dummyanni/Timeraft/wiki)
+   * [Projektiplaan] (https://github.com/dummyanni/Timeraft/wiki/Projektiplaan)
    
    * [Testkeskkond](https://timeraft.cloudapp.net)
