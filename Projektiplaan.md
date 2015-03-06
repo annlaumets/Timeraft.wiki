@@ -1,8 +1,13 @@
 <h3 align="center">PROJEKTIPLAAN</h3>
 
 * **Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
-
-  Oleme otsustanud kasutada järgmiseid keeli: HTML5, CSS3, Javascript, PHP, SQL. Tehnoloogiatest  kasutame AJAXit. See nimekiri pole lõplik, vajaduse korral kasutame jooksvalt ka muid tehnoloogiad ja kodeerimiskeeli. Lisaks kasutamine MySQL WorkBenchi. 
+ 
+  * HTML5
+  * CSS3
+  * Javascript
+  * PHP 
+  * MySQL
+  * AJAX
 
 * **Meeskonna ja rollide kirjeldus**
 
