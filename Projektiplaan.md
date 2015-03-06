@@ -2,7 +2,7 @@
 
 * **Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?**
 
-  Oleme otsustanud kasutada järgmiseid keeli: HTML5, CSS3, Javascript, PHP, MySQL. Tehnoloogiatest  kasutame AJAXit. See nimekiri pole lõplik, vajaduse korral kasutame jooksvalt ka muid tehnoloogiad ja kodeerimiskeeli.
+  Oleme otsustanud kasutada järgmiseid keeli: HTML5, CSS3, Javascript, PHP, SQL. Tehnoloogiatest  kasutame AJAXit. See nimekiri pole lõplik, vajaduse korral kasutame jooksvalt ka muid tehnoloogiad ja kodeerimiskeeli. Lisaks kasutamine MySQL WorkBenchi. 
 
 * **Meeskonna ja rollide kirjeldus**
 
