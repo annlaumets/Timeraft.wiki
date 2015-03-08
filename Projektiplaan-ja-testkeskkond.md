@@ -14,3 +14,4 @@
  Meeskonnaliikmete rolle jagasime nii, et igaüks saab natuke midagi kõigest teha. Andre tegeleb rohkem backendiga,              Viktoria ja Annika rohkem frontendiga. Andre kirjutab lisaks dokumentatsiooni (Viki teeb ilusaks). Meeskonnatöös on tähtsal kohal arutelu. Projektijuhiks valisime Annika, aga ülesannete jagamine käib siiski grupiarutelu kaudu. Plaanime projekti panustada enam-vähem võrdse ajahulga. Kuna meil kõigil on reeded vabad, siis saame reedeti kokku ja arendame. Vajadusel arendame ka muudel aegadel, näiteks teisipäeviti, kui toimub vaid üks loeng. Pigem arendame koos, vajadusel eraldi. Plaanime teha enamiku asju varem ära, et mitte teha projekti viimasel hetkel. 
 
 * [Esialgne tööülesannete jaotus](https://github.com/dummyanni/Timeraft/milestones)
+* [Testkeskkond](http://timeraft.cloudapp.net/)
