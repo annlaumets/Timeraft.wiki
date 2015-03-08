@@ -8,4 +8,3 @@
  * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
  * Andmete küsimine andmebaasist
  * Andmete salvestamine andmebaasi
- * AJAX kasutamine
