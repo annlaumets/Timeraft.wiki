@@ -1,6 +1,5 @@
-**II ETAPP**
-
-**Lisatud töövõtete ja funktsionaalsuste nimekiri**
+<h3 align="center">II ETAPP</h3>
+**<p align="center">Lisatud töövõtete ja funktsionaalsuste nimekiri</p>**
 
  * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele
  * Projektiplaan
