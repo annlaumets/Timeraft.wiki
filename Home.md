@@ -11,3 +11,5 @@
    * [Projektiplaan] (https://github.com/dummyanni/Timeraft/wiki/Projektiplaan)
    
    * [Testkeskkond](http://timeraft.cloudapp.net)
+
+   * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/II-etapi-kokkuv%C3%B5te)
