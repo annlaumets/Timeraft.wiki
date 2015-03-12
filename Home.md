@@ -8,7 +8,7 @@
 
 2. Teine etapp
 
-   * [Projektiplaan] (https://github.com/dummyanni/Timeraft/wiki/Projektiplaan)
+   * [Projektiplaan] (https://github.com/dummyanni/Timeraft/wiki/Projektiplaan-ja-testkeskkond)
    
    * [Testkeskkond](http://timeraft.cloudapp.net)
 
