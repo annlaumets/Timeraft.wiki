@@ -1,3 +1,5 @@
+<h3 align="center">VEEBIRAKENDUSE OPTIMEERIMINE</h3>
+
 Meie veebirakenduse optimaalsust hindasime Google PageSpeed ja Pingdomi abil. 
 
 Mõlema veebilehe tulemuste põhjal tuli välja, et kõige rohkem vajas tähelepanu _leverage browser caching_, seda eelkõige selle pärast, et kasutame palju pilte (nupud, logod). Selle parandamiseks lisasime .htaccess faili n-ö _expire dates_ pilditüüpidele JavaScripti failidele ning CSSile.
