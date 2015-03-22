@@ -2,7 +2,7 @@
 
 Meie veebirakenduse optimaalsust hindasime Google PageSpeed ja Pingdomi abil. 
 
-Mõlema veebilehe tulemuste põhjal tuli välja, et kõige rohkem vajas tähelepanu _leverage browser caching_, seda eelkõige selle pärast, et kasutame palju pilte (nupud, logod). Selle parandamiseks lisasime .htaccess faili n-ö _expire dates_ pilditüüpidele JavaScripti failidele ning CSSile.
+Mõlema veebilehe tulemuste põhjal tuli välja, et kõige rohkem vajas tähelepanu _leverage browser caching_, seda eelkõige selle pärast, et kasutame palju pilte (nupud, logod). Selle parandamiseks lisasime .htaccess faili n-ö _expire dates_ pilditüüpidele, JavaScripti failidele ning CSSile.
 
 Teine probleemne koht oli _render-blocking JavaScript_. Lisasime hetkel _external_ JavaScript failidele _async_, kuhu võimalik. **Viki kommenteerib:** Leidsin [sellise koha](http://www.feedthebot.com/pagespeed/defer-loading-javascript.html), kus soovitab ühte skripti HTMLi sisse panna. See pidi parim variant olema _external_ JavaScript failide korral, kui seda allikat usaldada. Samas siis vist pole lahusust, nii et hetkel ei teinud niiviisi.
 
