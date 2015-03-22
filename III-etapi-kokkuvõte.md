@@ -4,3 +4,4 @@
 * [III etapi _tag_](https://github.com/dummyanni/Timeraft/releases/tag/3_etapp)
  * Agregeeritud andmete esitamine
  * Autentimine (Facebook)
+ * Päringute arvu ja mahu piiramine
