@@ -10,4 +10,4 @@ Veel üks soovitus Google PageSpeedi poolt oli pildifaile optimiseerida. Seda ei
 
 Peaksime samuti minimeerima JavaScripti failide arvu. Pingdom soovitas JavaScripti faile ühendada. 
 
-Google PageSpeed lõplik hinne 90/100 ja Pingdomi 88/100. Pingdomis võttis hinnet alla Facebookiga seotud _redirect chain_ ja üldse igasugused Facebooki nupu ja sisse logimisega seotud asjad. Ei leidnud praegu mingit tarka viisi, et sellest probleemist lahti saada, lihstalt õnnelikud, et Facebooki _log in_ lõpuks töötab!
+Google PageSpeed lõplik hinne 90/100 ja Pingdomi 88/100. Pingdomis võttis hinnet alla Facebookiga seotud _redirect chain_ ja üldse igasugused Facebooki nupu ja sisse logimisega seotud asjad. Ei leidnud praegu mingit tarka viisi, et sellest probleemist lahti saada, lihtsalt õnnelikud, et Facebooki _log in_ lõpuks töötab!
