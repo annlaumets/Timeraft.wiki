@@ -19,3 +19,7 @@
    * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/III-etapi-kokkuv%C3%B5te)
 
    * [Päringute arvu ja mahu piiramine](https://github.com/dummyanni/Timeraft/wiki/Veebirakenduse-optimeerimine)
+
+4. Neljas etapp
+
+   * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/IV-etapi-kokkuv%C3%B5te)
