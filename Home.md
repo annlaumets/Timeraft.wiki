@@ -29,3 +29,7 @@
 5. Viies etapp
 
    * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/V-etapi-kokkuv%C3%B5te)
+
+6. Kuues etapp
+
+   * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/VI-etapi-kokkuv%C3%B5te)
