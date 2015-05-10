@@ -1,8 +1,12 @@
 <h3 align="center">JÕUDLUSTESTID</h3>
 
 ![](http://i.imgur.com/WQjBms5.png)
+Antud joonisel on näha, et kasutajate arvu suurenedes ei suurene lehekülgede laadimise aeg. Samas on see kogu aeg keskmiselt 20 sekundit, mis pole kõige ideaalsem tulemus. 
+***
 
 ![](http://i.imgur.com/0T6yzpP.png)
+
+***
 
 ![](http://i.imgur.com/uq7iow7.png)
 
