@@ -3,5 +3,4 @@
 
 * [VI etapi _tag_](https://github.com/dummyanni/Timeraft/releases/tag/6_etapp)
  * [Jõudlustestid](https://github.com/dummyanni/Timeraft/wiki/Jõudlustestid)
- * 
  
