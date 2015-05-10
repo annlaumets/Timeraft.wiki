@@ -20,10 +20,14 @@ Siin joonisel on näha, et kasutajate ja päringute arvu kasvades tõuseb ka ül
 
 ![](http://i.imgur.com/UvnaY2n.png)
 
+Korduste õnnestumine
 ***
 
 ![](http://i.imgur.com/N51nZAn.png)
 
+
 ***
 
 ![](http://i.imgur.com/FEYnS1J.png)
+
+Korduste ebaõnnestumised puudusid
