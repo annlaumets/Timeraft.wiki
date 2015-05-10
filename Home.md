@@ -33,3 +33,4 @@
 6. Kuues etapp
 
    * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/VI-etapi-kokkuv%C3%B5te)
+   * [Jõudlustestid](https://github.com/dummyanni/Timeraft/wiki/Jõudlustestid)
