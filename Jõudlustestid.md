@@ -1,4 +1,5 @@
 <h3 align="center">JÕUDLUSTESTID</h3>
+Jõudlustestid on tehtud nii, et pealehelt laetakse kõik elemendid. Seejärel logitakse sisse. Seejärel avatakse "board". Vaadatakse taski infot. Laetakse board uuesti ja siis logitakse välja. Aega kulub palju sellepärast, et testid tehti chrome "recordimise järgi", aga samas probleeme on boardide/taskide laadimisega. 
 
 ![](http://i.imgur.com/WQjBms5.png)
 
