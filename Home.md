@@ -1,6 +1,7 @@
 <h3 align="center">TIMERAFT</h3>
 <h4 align="center"> Veebirakenduste loomise projekt 2015</h4>
 <p align="center">Andre Tättar, Annika Laumets, Viktoria Plemakova</p>
+<p align="center"><a href="https://github.com/dummyanni/Timeraft/wiki/Funktsionaalsed-nõuded">Funktsionaalsed nõuded</a></p>
 
 1. Esimene etapp
 
