@@ -11,12 +11,6 @@ Antud joonisel on näha, et kasutajate arvu kasvades ei suurene lehekülgede laa
 Siin joonisel on näha, et kasutajate ja päringute arvu kasvades tõuseb ka ülekandekiirus. 
 ***
 
-![](http://i.imgur.com/uq7iow7.png)
-
-See ka mingi graaf. Näha on mingit aega.
-
-***
-
 ![](http://i.imgur.com/cc7OPlA.png)
 
 Siin joonisel on ka midagi näha - igasuguseid aegu ja asju. Põhimõtteliselt lühidalt - boardid 2,7,4,8,5 on kõige aeglasemad. Need ongi 2- boardide laadimine, 4- polling ja mingi taski näitamine, 5- on ka mingi polling, 7- laeb boarde ja 8 on logi välja. Põhimõtteliselt võib järeldada, et polling teeb aeglaseks ja algne andmete laadimine teeb aeglaseks. 
@@ -26,11 +20,6 @@ Siin joonisel on ka midagi näha - igasuguseid aegu ja asju. Põhimõtteliselt l
 ![](http://i.imgur.com/UvnaY2n.png)
 
 Korduste õnnestumine on 100 %.
-***
-
-![](http://i.imgur.com/N51nZAn.png)
-
-Seda tegelikult polegi vaja, seal üleval on ka selline graaf.
 
 ***
 
