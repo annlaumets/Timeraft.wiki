@@ -36,3 +36,7 @@
    * [Etapi kokkuvõte](https://github.com/dummyanni/Timeraft/wiki/VI-etapi-kokkuv%C3%B5te)
     
    * [Jõudlustestid](https://github.com/dummyanni/Timeraft/wiki/Jõudlustestid)
+
+7. Seitsmes etapp
+
+   * [_tag_](https://github.com/dummyanni/Timeraft/releases/tag/7_etapp) for time being
