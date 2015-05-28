@@ -39,4 +39,4 @@
 
 7. Seitsmes etapp
 
-   * [_tag_](https://github.com/dummyanni/Timeraft/releases/tag/7_etapp) for time being
+   * [_tag_](https://github.com/dummyanni/Timeraft/releases/tag/7_etapp_v1.1) for time being
