@@ -39,4 +39,5 @@
 
 7. Seitsmes etapp
 
-   * [_tag_](https://github.com/dummyanni/Timeraft/releases/tag/7_etapp_v1.1) for time being
+   * [_tag_](https://github.com/dummyanni/Timeraft/releases/tag/7_etapp_v1.2) for time being
+   * Tegime kõike, mis üle jäi
